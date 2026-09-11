@@ -1,53 +1,21 @@
-CassandraUnit provide a command line tools to load Data Set in your cassandra cluster.
+> **This page has moved.**
+>
+> CassandraUnit's documentation now lives in the repository, so that it is versioned with the code
+> and reviewed alongside it. This wiki is no longer maintained — everything on it described
+> CassandraUnit 3.x/4.x, and much of it documented classes and options that no longer exist.
 
-## Installation
+## This feature was removed
 
-1. Get the latest CassandraUnit distribution (cassandra-unit-{last-version}-bin.tar.gz) :
+The `cu-loader` and `cu-starter` command line tools were removed in 5.0.0. `cu-starter` had in fact
+never worked: it read a `samples/cassandra.yaml` that the distribution did not ship, swallowed the
+resulting error and exited successfully. Neither tool had any test coverage.
 
- * from the github download section [here](https://github.com/jsevellec/cassandra-unit/downloads)
- * from the central maven repository [here](http://search.maven.org/#browse%7C1133767736)
+Drive [`EmbeddedCassandraServerHelper`](https://github.com/jsevellec/cassandra-unit/blob/main/docs/embedded-server.md) from code instead.
 
-2. extract the distribution into the directory of your choice
+See **[Migrating from 4.x](https://github.com/jsevellec/cassandra-unit/blob/main/docs/migrating-from-4.md)** for what to do instead, and
+**[the documentation index](https://github.com/jsevellec/cassandra-unit/blob/main/docs/)** for everything else.
 
-3. add the bin directory of the distribution to your path (to allow the use of the command everywhere) 
+---
 
-4. execute : "cu-loader" (it's the name of the command)
-
-If the usage is printed, everything is ok :
-    
-
-    Missing required options: f, h, p
-    usage: CassandraUnitLoader is a tool to load CassandraUnit data Set into cassandra cluster
-     -f,--file <arg>                dataset to load
-     -h,--host <arg>                target host (required)
-     -o,--onlySchema                only load schema (optional)
-     -p,--port <arg>                target port (required)
-     -r,--replicationFactor <arg>   override the replication factor set in the dataset (optional)
-     -s,--strategy <arg>            override the strategy set in the dataset (optional)
-
-## Use
-
-The command is available for : 
-
-* linux and Macosx platform : cu-loader
-* windows platform : cu-loader.bat
-
-Here is the argument options list you can use : 
-
-* -f (or --file) <arg> : dataset to load (required)
-* -h (or --host) <arg> : target cassandra node host (required)
-* -p (or --port) <arg> : target cassandra node port (required)
-
-* -o (or --onlySchema) : only load schema (optional)
-* -r (or --replicationFactor) <arg> : override the replication factor set in the dataset (optional)
-* -s (or --strategy) <arg>:  override the strategy set in the dataset (optional)
-
-## Example of use
-
-A simple example : 
-
-    cu-loader -f datasetDefaultValue.xml -h localhost -p 9160
-
-A more complex example : 
-    
-    cu-loader -f datasetDefaultValue.xml -h 10.10.10.01 -p 9160 -o -r 3 -s org.apache.cassandra.locator.NetworkTopologyStrategy
+*The content that used to be here is still available in this wiki's
+[page history](https://github.com/jsevellec/cassandra-unit/wiki/How-to-use-it-in-command-line/_history).*

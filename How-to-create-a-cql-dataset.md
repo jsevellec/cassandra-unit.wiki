@@ -1,14 +1,13 @@
-Cassandra-unit support CQL3 script as input dataset to load data.
+> **This page has moved.**
+>
+> CassandraUnit's documentation now lives in the repository, so that it is versioned with the code
+> and reviewed alongside it. This wiki is no longer maintained — everything on it described
+> CassandraUnit 3.x/4.x, and much of it documented classes and options that no longer exist.
 
-Internally, to be able to run CQL Script against cassandra-instance (embedded or not), we are using the datastax cassandra java driver.
+### → **[Datasets](https://github.com/jsevellec/cassandra-unit/blob/main/docs/datasets.md)**
 
-cassandra-unit CQL dataset support :
-* Multi statements per dataSet 
-* Multi lines statements
+---
 
-Each statement has to be closed with ";"
-
-By default, cassandra-unit in managing for you the keyspace creation/deletion. So, for example, your CQL Script don't need to provide the keyspace creation statement as the first statement.
-
-To not delegate the creation/deletion of the keyspace, just set the appropriate value when instanciating your CQLdataset
-
+*The content that used to be here is still available in this wiki's
+[page history](https://github.com/jsevellec/cassandra-unit/wiki/How-to-create-a-cql-dataset/_history), but it is out of date
+and should not be relied on.*

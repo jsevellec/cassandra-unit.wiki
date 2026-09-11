@@ -1,23 +1,13 @@
-There are many ways to integrate CassandraUnit in your project
+> **This page has moved.**
+>
+> CassandraUnit's documentation now lives in the repository, so that it is versioned with the code
+> and reviewed alongside it. This wiki is no longer maintained — everything on it described
+> CassandraUnit 3.x/4.x, and much of it documented classes and options that no longer exist.
 
-1. If you are using Maven, CassandraUnit releases are available in Maven central repository.
-So you can just edit your pom.xml and add this test dependency:
+### → **[Getting started](https://github.com/jsevellec/cassandra-unit/blob/main/docs/getting-started.md)**
 
-		<dependency>
-			<groupId>org.cassandraunit</groupId>
-			<artifactId>cassandra-unit</artifactId>
-			<version>3.7.1.1-SNAPSHOT</version>
-			<scope>test</scope>
-		</dependency>
+---
 
-  Snapshots are available too by declaring a maven repository with this url : 
-  https://oss.sonatype.org/content/repositories/snapshots/
-
-2. You can get jar at this url :
-[Maven repository download](http://search.maven.org/#search%7Cga%7C1%7Ccassandra-unit)
-
-3. You can build it :
-To build it you need to have an installation of maven version >=2.x
-You have to :
-    * Clone the git repository from a tag to get a special version or from master if your want to get on top of it.
-    * execute at the source home directory (where there is the pom.xml) : mvn package
+*The content that used to be here is still available in this wiki's
+[page history](https://github.com/jsevellec/cassandra-unit/wiki/How-to-integrate-it-in-your-project/_history), but it is out of date
+and should not be relied on.*
